@@ -8,7 +8,7 @@ the pinned kRPC client, protobuf and PyInstaller there, builds the one-file .exe
         GameData\\KSPFlightTablet\\KSPFlightTablet.exe
         GameData\\KSPFlightTablet\\flight_tablet.html
         GameData\\KSPFlightTablet\\KSPFlightTablet.version     (KSP-AVC file: CKAN reads the KSP versions from it)
-        GameData\\KSPFlightTablet\\LICENSE.txt, README.md, THIRD-PARTY-NOTICES.txt
+        GameData\\KSPFlightTablet\\LICENSE.txt, README.md, GUIDE.md, THIRD-PARTY-NOTICES.txt
 
 The version comes from VERSION at the top of ksp_flight_tablet.py.
 """
@@ -119,6 +119,7 @@ def main():
     shutil.copy2(os.path.join(dist, FOLDER + ".exe"), stage)
     shutil.copy2(os.path.join(HERE, "flight_tablet.html"), stage)
     shutil.copy2(os.path.join(HERE, "README.md"), stage)
+    shutil.copy2(os.path.join(HERE, "docs", "GUIDE.md"), stage)
     shutil.copy2(os.path.join(HERE, "LICENSE"), os.path.join(stage, "LICENSE.txt"))
     with open(os.path.join(stage, FOLDER + ".version"), "w", encoding="utf-8") as handle:
         json.dump(avc_file(ver), handle, indent=2)

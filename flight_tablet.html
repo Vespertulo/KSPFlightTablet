@@ -3747,7 +3747,7 @@ button:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
     if (ch.n > 0 && !chArmed) todo.push(['chutes', 'ARM CHUTES']);
     let cls = 'info', text, btn = 'Next step', act = null, busy = false;
     const S5 = n => 'STEP ' + n + ' OF 5 · ';
-    if (re === undefined) { cls = 'warn'; text = 'CLOSE THE PC SERVER AND RUN RUN_TABLET.BAT AGAIN'; }
+    if (re === undefined) { cls = 'warn'; text = 'CLOSE THE PC SERVER AND START IT AGAIN'; }
     else if (!atm) { text = 'NO AIR AT ' + String(b.name).toUpperCase() + ' · GO TO LANDING TAB'; }
     else if (down) {
       cls = 'good'; btn = '5 Down';
