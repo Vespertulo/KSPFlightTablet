@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+release/
+PluginData/
+tablet_log.txt
+tablet_log.txt.*
+tablet_mission.json
+tablet_maps/
+mechjeb_check_log.txt
